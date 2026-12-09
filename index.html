@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Baixe as versões para Windows do MOP e do BBP Academy, em formato instalável ou portátil.">
+  <meta name="theme-color" content="#101b19">
+  <title>MOP e BBP Academy | Downloads</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="layout masthead-inner">
+      <a class="brand" href="#inicio">NOXUZ</a>
+      <nav aria-label="Projetos">
+        <a href="#mop">MOP</a>
+        <a href="#bbp-academy">BBP Academy</a>
+        <a href="#como-usar">Como usar</a>
+      </nav>
+    </div>
+  </header>
+  <main id="inicio">
+    <section class="layout intro" aria-labelledby="titulo">
+      <div>
+        <h1 id="titulo">MOP e<br> BBP Academy</h1>
+        <p>Aplicativos para registrar a operação de monitoramento e treinar equipes de recepção e portaria.</p>
+      </div>
+      <p class="platform">Downloads para Windows x64</p>
+    </section>
+
+    <div class="layout products">
+      <article id="mop" class="product mop" aria-labelledby="mop-title">
+        <header class="product-header">
+          <p class="version">v3.0.0 · Estável</p>
+          <h2 id="mop-title">MOP</h2>
+          <p class="subtitle">Monitoring Operations Platform</p>
+          <p>Livro de turno digital para acompanhar ocorrências, pendências e a passagem de turno em centrais de monitoramento.</p>
+        </header>
+        <div class="downloads" aria-label="Downloads do MOP">
+          <a class="button primary" href="https://github.com/NOXUZ-CySec/MOP/releases/download/v3.0.0/MOP-Instalador-3.0.0.exe">Baixar instalador <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="https://github.com/NOXUZ-CySec/MOP/releases/download/v3.0.0/MOP-Portable-3.0.0.exe">Baixar portátil <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="product-details">
+          <section aria-labelledby="mop-features">
+            <h3 id="mop-features">Funcionalidades</h3>
+            <ul>
+              <li>Registro de ocorrências, pendências e rotinas.</li>
+              <li>Passagem de turno com confirmação de leitura e ciência por ocorrência.</li>
+              <li>Central de notificações, checklists, escala e relatórios.</li>
+              <li>Perfis de operador, supervisor e administrador.</li>
+            </ul>
+          </section>
+          <section aria-labelledby="mop-build">
+            <h3 id="mop-build">Construção</h3>
+            <p>Aplicativo desktop em Electron e Node.js, com interface em TypeScript, persistência local em SQLite e integração com Supabase para ambientes configurados.</p>
+          </section>
+          <section aria-labelledby="mop-start">
+            <h3 id="mop-start">Uso no turno</h3>
+            <p>Ao iniciar o plantão, confira o resumo e registre a ciência. Durante o turno, atualize as ocorrências e pendências para a próxima equipe.</p>
+          </section>
+        </div>
+        <footer class="project-links">
+          <a href="https://github.com/NOXUZ-CySec/MOP/releases/tag/v3.0.0">Notas da versão</a>
+          <a href="https://github.com/NOXUZ-CySec/MOP/releases/download/v3.0.0/SHA256SUMS.txt">SHA-256</a>
+        </footer>
+      </article>
+
+      <article id="bbp-academy" class="product academy" aria-labelledby="bbp-title">
+        <header class="product-header">
+          <p class="version">v0.10.0 · Prévia</p>
+          <h2 id="bbp-title">BBP Academy</h2>
+          <p class="subtitle">Simulador de treinamento operacional</p>
+          <p>Ambiente de prática para equipes de condomínios empresariais, com atividades guiadas, simulação de rotinas e feedback.</p>
+        </header>
+        <div class="downloads" aria-label="Downloads do BBP Academy">
+          <a class="button primary" href="https://github.com/noxuzcysec/downloads/releases/download/bbp-academy-v0.10.0/BBP.Academy.Setup.0.10.0.exe">Baixar instalador <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="https://github.com/noxuzcysec/downloads/releases/download/bbp-academy-v0.10.0/BBP.Academy.Portable.0.10.0.exe">Baixar portátil <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="product-details">
+          <section aria-labelledby="bbp-features">
+            <h3 id="bbp-features">Funcionalidades</h3>
+            <ul>
+              <li>Catálogo para Gestão, TI, Monitoramento e Recepção e Portaria.</li>
+              <li>Simulação de titulares, crachás e níveis de acesso com dados fictícios.</li>
+              <li>Prática guiada e livre, avaliação por competências e progresso local.</li>
+              <li>Trilha de LGPD aplicada à rotina de cada setor.</li>
+            </ul>
+          </section>
+          <section aria-labelledby="bbp-build">
+            <h3 id="bbp-build">Construção</h3>
+            <p>Aplicativo desktop em Electron com interface local em HTML, CSS e JavaScript. A autenticação usa uma API em Cloudflare Workers.</p>
+          </section>
+          <section aria-labelledby="bbp-start">
+            <h3 id="bbp-start">Uso no treinamento</h3>
+            <p>Entre com uma conta provisionada e conexão à internet. Escolha seu setor, siga a atividade proposta e consulte o resultado ao concluir.</p>
+          </section>
+        </div>
+        <footer class="project-links">
+          <a href="https://github.com/noxuzcysec/downloads/releases/tag/bbp-academy-v0.10.0">Notas da versão</a>
+          <a href="https://github.com/noxuzcysec/downloads/releases/download/bbp-academy-v0.10.0/SHA256SUMS.txt">SHA-256</a>
+        </footer>
+      </article>
+    </div>
+
+    <section id="como-usar" class="layout usage" aria-labelledby="usage-title">
+      <h2 id="usage-title">Como usar</h2>
+      <div>
+        <h3>Instalador</h3>
+        <p>Baixe o arquivo, execute e siga o assistente. Depois, abra o aplicativo pelo menu Iniciar.</p>
+      </div>
+      <div>
+        <h3>Portátil</h3>
+        <p>Baixe e abra o executável diretamente. Para atualizar, baixe a nova versão nesta página.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="layout">
+      <a class="brand" href="#inicio">NOXUZ</a>
+      <a href="https://github.com/noxuzcysec/downloads">Repositório de downloads no GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>
